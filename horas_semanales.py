@@ -1,4 +1,4 @@
-# Fase 5 - Evaluación Final POA(Prueba Objetiva Abierta)
+# Fase 5 - Evaluación Final POA
 # Problema 5: Horas trabajadas por semana y clasificación de la jornada laboral
 
 UMBRAL_HORAS = 40  # Si el total semanal es mayor a 40 -> "Sobretiempo"
